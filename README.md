@@ -1,4 +1,8 @@
-![start](https://file.garden/Z6VDF8heFD8ZlcWE/Untitled299_20260901235853.png)
+![start]
+
+Big fat wip I'm redoing this later in my own theme but for now have my headmates because its basically the same thing
+
+(https://file.garden/Z6VDF8heFD8ZlcWE/Untitled299_20260901235853.png)
 - - -
 
 
